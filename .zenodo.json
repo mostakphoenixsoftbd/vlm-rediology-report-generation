@@ -1,0 +1,19 @@
+{
+  "title": "vlm-cxr-benchmark: code for evaluating vision-language models for automated radiology report generation on MIMIC-CXR",
+  "upload_type": "software",
+  "description": "Code (no data) for a pre-specified benchmark of three chest X-ray report generators (CNN-RNN, Swin-BERT, MedGemma-4B) on the official MIMIC-CXR test split, scored with NLP metrics (BLEU, METEOR, ROUGE-L, CIDEr, RadGraph F1) and clinical-efficacy and hallucination metrics (CheXbert). MIMIC-CXR is not included; users must obtain it through PhysioNet credentialed access.",
+  "creators": [
+    {
+      "name": "Ahmed, Mostak",
+      "affiliation": "University of Dhaka",
+      "orcid": "0009-0001-5548-6461"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "[[AUTHOR: version, e.g. 1.0.0]]",
+  "keywords": ["radiology report generation", "chest X-ray", "MIMIC-CXR", "vision-language models", "benchmarking", "hallucination", "CheXbert"],
+  "related_identifiers": [
+    {"identifier": "[[AUTHOR: article DOI after acceptance]]", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

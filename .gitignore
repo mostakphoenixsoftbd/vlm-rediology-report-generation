@@ -1,0 +1,29 @@
+# Never commit data, outputs or weights (PhysioNet DUA)
+pipeline_share/
+manuscript/
+*.jsonl
+*.npy
+*.pt
+*.pth
+*.gguf
+*.csv
+*.csv.gz
+*.jpg
+*.png
+*.tiff
+*.pdf
+*.svg
+qualitative_examples.json
+results.json
+testset_summary.json
+check_numbers_report.csv
+
+# Environment
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+
+# Third-party code without redistribution permission (see THIRD_PARTY_NOTICES.md)
+pipeline/label_reports.py
+pipeline/r2gen_text.py

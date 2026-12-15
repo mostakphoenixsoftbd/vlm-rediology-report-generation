@@ -1,0 +1,59 @@
+# Fixed design constants that may appear in the manuscript (one number per line; # comments).
+1000      # bootstrap resamples
+500       # resamples for study-level Spearman CIs
+14        # CheXpert observations
+13        # observations in the hallucination set
+224       # CNN-RNN / Swin-BERT input size (px)
+256       # CNN-RNN word embedding / attention dim; Swin-BERT encoder config image size
+512       # CheXbert max tokens; LSTM hidden size; Q1 image storage size
+896       # MedGemma input size
+1024      # test-image storage size; DenseNet feature channels
+100       # max tokens (CNN-RNN; pre-registered R2Gen)
+300       # MedGemma max tokens
+200       # quantisation-sensitivity sample
+42        # seed
+43
+44
+30        # max CNN-RNN epochs
+0.0004    # learning rate
+64        # batch size
+377110    # MIMIC-CXR-JPG images (PhysioNet page)
+227835    # MIMIC-CXR studies (PhysioNet page)
+227827
+65379     # MIMIC-CXR patients (Johnson et al. 2019)
+11887     # llama.cpp build
+2020
+2015
+4335      # R2Gen checkpoint vocabulary (verified from the checkpoint)
+231483    # MIMIC-CXR examples in MedGemma training (arXiv 2507.05201, Table 1)
+0.001     # p-value display floor (<0.001)
+121       # DenseNet-121
+101       # ResNet-101
+49        # 7 x 7 attention regions
+0.5       # CNN-RNN dropout
+16        # F16 projector; 16 GB RAM
+4096      # llama.cpp context length
+95        # JPEG quality of stored test images
+1.5       # METEOR version
+1.2       # pycocoevalcap version; ROUGE-L beta
+11        # Windows 11
+250       # abstract word limit
+26        # protocol date (26 Oct 2026)
+# --- numbers quoted from published papers (cite the key next to them in the text) ---
+22.8      # Tanno2025FlamingoCXR: AI-only clinically significant errors (%)
+14.0      # Tanno2025FlamingoCXR: human-only errors (%)
+22.1      # Miura2021Factual: F1 gain
+697000    # ZambranoChaves2025LLaVARad: image-text pairs
+28        # protocol v1.2 date (28 Oct 2026)
+4253      # R2Gen rebuild rule sizes (protocol v1.2): per-image findings
+3534      #   per-study findings
+5236      #   per-image findings-else-impression
+4410      #   per-study findings-else-impression
+14662     # Swin-BERT WordPiece vocabulary size
+61.3      # Swin-BERT parameters (millions)
+128       # Swin-BERT max word pieces
+96        # Swin-V2 embedding dimension
+12        # Swin-V2 attention heads (3-6-12-24)
+24        # Swin-V2 attention heads (3-6-12-24)
+768       # Swin-V2 output / BERT decoder hidden size
+1.3       # protocol version

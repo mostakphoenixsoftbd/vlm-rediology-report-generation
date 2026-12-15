@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software release."
+title: "vlm-cxr-benchmark: code for evaluating vision-language models for automated radiology report generation on MIMIC-CXR"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Mostak
+    affiliation: University of Dhaka
+    # orcid: "https://orcid.org/0009-0001-5548-6461"
+version: "[[AUTHOR: version, e.g. 1.0.0]]"
+date-released: "[[AUTHOR: YYYY-MM-DD]]"
+doi: "[[AUTHOR: DOI after Zenodo]]"
+license: MIT
+repository-code: "https://github.com/mostakphoenixsoftbd/vlm-rediology-report-generation"
+keywords:
+  - radiology report generation
+  - chest X-ray
+  - MIMIC-CXR
+  - vision-language models
+  - benchmarking
+  - hallucination
+  - CheXbert
+preferred-citation:
+  type: article
+  title: "Evaluating Vision-Language Models for Automated Radiology Report Generation and Clinical Accuracy on the MIMIC-CXR Dataset"
+  authors:
+    - family-names: Ahmed
+      given-names: Mostak
+      affiliation: University of Dhaka
+  journal: "[[AUTHOR: journal after acceptance]]"
+  year: "[[AUTHOR: year]]"
+  doi: "[[AUTHOR: article DOI]]"

@@ -6,10 +6,9 @@ authors:
   - family-names: Ahmed
     given-names: Mostak
     affiliation: University of Dhaka
-    # orcid: "https://orcid.org/0009-0001-5548-6461"
-version: "[[AUTHOR: version, e.g. 1.0.0]]"
-date-released: "[[AUTHOR: YYYY-MM-DD]]"
-doi: "[[AUTHOR: DOI after Zenodo]]"
+    orcid: "https://orcid.org/0009-0001-5548-6461"
+version: "1.0.0"
+date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/mostakphoenixsoftbd/vlm-rediology-report-generation"
 keywords:
@@ -27,6 +26,4 @@ preferred-citation:
     - family-names: Ahmed
       given-names: Mostak
       affiliation: University of Dhaka
-  journal: "[[AUTHOR: journal after acceptance]]"
-  year: "[[AUTHOR: year]]"
-  doi: "[[AUTHOR: article DOI]]"
+  status: in-preparation

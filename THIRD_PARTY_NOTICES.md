@@ -13,8 +13,7 @@ distributed in this repository. Each keeps its own licence and terms. Licences w
 <https://github.com/cuhksz-nlp/R2Gen> (Chen Z, Song Y, Chang T-H, Wan X. Generating radiology reports
 via memory-driven Transformer. EMNLP 2020. doi:10.18653/v1/2020.emnlp-main.112). The upstream
 repository has **no licence file** as of 2026-11-08. Copyright remains with the R2Gen authors.
-`[[AUTHOR: obtain permission from the R2Gen authors, or replace this file with an independent
-implementation, before publishing; see the release report]]`
+**This file is not distributed in this repository.** Users who need it should take the function from the R2Gen repository and follow its terms.
 
 ### `pipeline/sections.py` (adapted from MIT-LCP mimic-cxr)
 
@@ -54,7 +53,7 @@ Software License Agreement (Docket S20-295)**: internal academic non-commercial 
 without written permission; programs based on the software are considered derivatives owned by
 Stanford. Commercial licensing: <http://techfinder2.stanford.edu/technology_detail.php?ID=43869>.
 The CheXbert weights are not included; users download `chexbert.pth` themselves.
-`[[AUTHOR: decide whether this file can be published under MIT; see the release report]]`
+**`pipeline/label_reports.py` is not distributed in this repository**, because the CheXbert licence does not allow redistribution without written permission.
 
 ### `pipeline/meteor_local.py`
 

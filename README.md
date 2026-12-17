@@ -3,7 +3,7 @@
 Code for the paper *Evaluating Vision-Language Models for Automated Radiology Report Generation and
 Clinical Accuracy on the MIMIC-CXR Dataset* (Mostak Ahmed, University of Dhaka).
 
-> Citation: `[[AUTHOR: DOI after Zenodo]]` (see [CITATION.cff](CITATION.cff)).
+> Citation: see [CITATION.cff](CITATION.cff). A Zenodo DOI is minted for each release.
 
 This repository contains **code only**. It contains no MIMIC-CXR data, no generated reports, no
 per-study labels and no model weights. To reproduce the results you must obtain MIMIC-CXR yourself
@@ -167,30 +167,46 @@ Schematic figures (no MIMIC data): `python figures/make_fig2_models.py`,
 | Figure 4 (NLP vs clinical metrics) | `figures/make_result_figures.py` | `fig4_nlp_vs_clinical` |
 | Figure 5 (hallucination by observation) | `figures/make_result_figures.py` | `fig5_hallucination_by_observation` |
 | Figure 6 (rank discordance) | `figures/make_result_figures.py` | `fig6_rank_discordance` |
-| Study flow table | `make_tables.py` | `table1b_study_flow.md` |
 | Table 2 (main results) | `make_tables.py` | `table2_main.md` |
 | Table 3 (pairwise comparisons) | `make_tables.py` | `table3_comparisons.md` |
 | Table 4 (hallucination by observation) | `make_tables.py` | `table4_hallucination_by_observation.md` |
 | Table 5 (NLP vs clinical discrepancy) | `make_tables.py` | `table5_discrepancy.md` |
-| Table 6 (labeler validity) | `make_tables.py` | `table6_labeller_validity.md` |
-| Supplementary Tables S1-S3 | `make_tables.py` | `tableS1_secondary_metrics.md`, `tableS2_safety.md`, `tableS3_sensitivity.md` |
+| Table 6 (labeller validity) | `make_tables.py` | `table6_labeller_validity.md` |
+| Table S1 (study flow) | `make_tables.py` | `table1b_study_flow.md` |
+| Table S2 (secondary metrics) | `make_tables.py` | `tableS1_secondary_metrics.md` |
+| Table S3 (per-observation precision, recall, F1) | `make_tables.py` | `tableS3_per_observation.md` |
+| Table S4 (safety measures) | `make_tables.py` | `tableS2_safety.md` |
+| Table S5 (uncertain counted as positive) | `make_tables.py` | `tableS5_uncertain_positive.md` |
+| Table S6 (sensitivity analyses) | `make_tables.py` | `tableS3_sensitivity.md` |
+| Table S7 (empty and truncated outputs) | `make_tables.py` | `tableS7_outputs.md` |
 
-`[[AUTHOR: check table and figure numbers against the final manuscript]]`
+Table 1 (models compared) and Table 7 (published results from the literature) are written by hand in the
+paper and are not produced by the code. File names starting with `tableS` do not follow the supplement
+numbering; the table above gives the mapping.
 
 Every number in the tables comes from `pipeline_share/results.json` and
 `pipeline_share/testset_summary.json`. MedGemma runs greedy decoding, Swin-BERT beam search without
 sampling, and the CNN-RNN is reported for seed 42 with seeds 43 and 44 giving run-to-run SD; small
 numerical differences can still occur across hardware, library versions and llama.cpp builds.
 
+## Files not distributed
+
+`pipeline/label_reports.py` (CheXbert labelling) and `pipeline/r2gen_text.py` (R2Gen text cleaning) are
+not included in this repository: they adapt code whose licence does not allow redistribution (see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). The steps that call them (`label_reports.py`, and
+`evaluate.py`, `run_cnn_rnn.py` through the text-cleaning import) therefore need those files; obtain CheXbert
+and R2Gen from their original repositories and follow their licences. The other scripts, the protocol and
+the tests are provided as they were used.
+
 ## Hardware and runtime
 
 The paper's results were produced on Windows 11, CPU only (Intel i7-1165G7, 4 cores, 16 GB RAM), no
 GPU. Approximate times on that machine: Swin-BERT ~8 s per image (~4.5 h for the test set);
-MedGemma-4B Q4_K_M several days for the test set; CNN-RNN training `[[AUTHOR: hours per seed]]`;
+MedGemma-4B Q4_K_M several days for the test set;
 the synthetic end-to-end test ~10 min. Generation steps are run one at a time (16 GB RAM). The code is
 CPU-only by design; `run_generation_queue.sh` and the llama.cpp path default assume Windows.
 
 ## Licence
 
-Code: MIT `[[AUTHOR: confirm]]`, see [LICENSE](LICENSE). Third-party code, models and data keep their
+Code: MIT, see [LICENSE](LICENSE). Third-party code, models and data keep their
 own licences, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

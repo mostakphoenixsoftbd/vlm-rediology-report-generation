@@ -3,7 +3,7 @@
 Code for the paper *Evaluating Vision-Language Models for Automated Radiology Report Generation and
 Clinical Accuracy on the MIMIC-CXR Dataset* (Mostak Ahmed, University of Dhaka).
 
-> Citation: see [CITATION.cff](CITATION.cff). A Zenodo DOI is minted for each release.
+> Citation: see [CITATION.cff](CITATION.cff). Archived at Zenodo: [10.5281/zenodo.25311237](https://doi.org/10.5281/zenodo.25311237) (v1.0.0; concept DOI for all versions: [10.5281/zenodo.25311236](https://doi.org/10.5281/zenodo.25311236)).
 
 This repository contains **code only**. It contains no MIMIC-CXR data, no generated reports, no
 per-study labels and no model weights. To reproduce the results you must obtain MIMIC-CXR yourself

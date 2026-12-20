@@ -8,6 +8,7 @@ authors:
     affiliation: University of Dhaka
     orcid: "https://orcid.org/0009-0001-5548-6461"
 version: "1.0.0"
+doi: 10.5281/zenodo.25311237
 date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/mostakphoenixsoftbd/vlm-rediology-report-generation"
